@@ -1,0 +1,121 @@
+Codigo_Produto;Marca;Tipo;Categoria; Preco_Unitario; Custo;Observacoes
+TI0001;Dell;Hardware;Seguranca da Informacao; 3368.13 ; 1956.65 ;Dados ficticios para analise de negocios em TI
+TI0002;Dell;Servicos;Infraestrutura; 7561.18 ; 4974.53 ;Dados ficticios para analise de negocios em TI
+TI0003;Microsoft;Equipamento;Servidores; 4726.61 ; 3246.92 ;Dados ficticios para analise de negocios em TI
+TI0004;Intelbras;Software;Infraestrutura; 6143.51 ; 3963.33 ;Dados ficticios para analise de negocios em TI
+TI0005;Microsoft;Hardware;Suporte Tecnico; 3361.7 ; 1913.07 ;Dados ficticios para analise de negocios em TI
+TI0006;Dell;Licenca;Suporte Tecnico; 7208.59 ; 4019.15 ;Dados ficticios para analise de negocios em TI
+TI0007;Dell;Hardware;Servidores; 7228.65 ; 5365.57 ;Dados ficticios para analise de negocios em TI
+TI0008;Fortinet;Software;Servidores; 5476.91 ; 3406.58 ;Dados ficticios para analise de negocios em TI
+TI0009;Ubiquiti;Hardware;Suporte Tecnico; 1149.85 ; 819.42 ;Dados ficticios para analise de negocios em TI
+TI0010;Dell;Servicos;Redes; 7295.87 ; 4796.66 ;Dados ficticios para analise de negocios em TI
+TI0011;Microsoft;Hardware;Servidores; 5130.42 ; 3518.02 ;Dados ficticios para analise de negocios em TI
+TI0012;Intelbras;Software;Infraestrutura; 2038.05 ; 1387.05 ;Dados ficticios para analise de negocios em TI
+TI0013;Intelbras;Hardware;Infraestrutura; 688.23 ; 382.05 ;Dados ficticios para analise de negocios em TI
+TI0014;Intelbras;Licenca;Redes; 4864.2 ; 2875.43 ;Dados ficticios para analise de negocios em TI
+TI0015;HP;Software;Servidores; 6427.83 ; 3616.66 ;Dados ficticios para analise de negocios em TI
+TI0016;HP;Licenca;Seguranca da Informacao; 5413.83 ; 3275.84 ;Dados ficticios para analise de negocios em TI
+TI0017;HP;Software;Seguranca da Informacao; 7168.92 ; 5303.4 ;Dados ficticios para analise de negocios em TI
+TI0018;Fortinet;Licenca;Seguranca da Informacao; 4855.99 ; 3419.71 ;Dados ficticios para analise de negocios em TI
+TI0019;Fortinet;Licenca;Servidores; 5606.62 ; 4090.2 ;Dados ficticios para analise de negocios em TI
+TI0020;Lenovo;Equipamento;Redes; 1194.79 ; 872.34 ;Dados ficticios para analise de negocios em TI
+TI0021;Intelbras;Hardware;Suporte Tecnico; 774.97 ; 442.03 ;Dados ficticios para analise de negocios em TI
+TI0022;Cisco;Hardware;Seguranca da Informacao; 7216.49 ; 4139.24 ;Dados ficticios para analise de negocios em TI
+TI0023;Dell;Software;Servidores; 1154.28 ; 807.35 ;Dados ficticios para analise de negocios em TI
+TI0024;Cisco;Servicos;Redes; 6876.89 ; 5103.48 ;Dados ficticios para analise de negocios em TI
+TI0025;Fortinet;Servicos;Infraestrutura; 835.3 ; 516.32 ;Dados ficticios para analise de negocios em TI
+TI0026;Microsoft;Licenca;Suporte Tecnico; 5178.77 ; 3336.7 ;Dados ficticios para analise de negocios em TI
+TI0027;Dell;Equipamento;Suporte Tecnico; 6744.33 ; 3760.82 ;Dados ficticios para analise de negocios em TI
+TI0028;Fortinet;Hardware;Suporte Tecnico; 7363.48 ; 4660.05 ;Dados ficticios para analise de negocios em TI
+TI0029;Dell;Equipamento;Seguranca da Informacao; 6008.51 ; 4442.09 ;Dados ficticios para analise de negocios em TI
+TI0030;Microsoft;Licenca;Seguranca da Informacao; 609.89 ; 399.77 ;Dados ficticios para analise de negocios em TI
+TI0031;Microsoft;Servicos;Redes; 5176.58 ; 3526.68 ;Dados ficticios para analise de negocios em TI
+TI0032;Cisco;Servicos;Redes; 3166.8 ; 1760.67 ;Dados ficticios para analise de negocios em TI
+TI0033;Dell;Equipamento;Servidores; 6764.85 ; 3983.66 ;Dados ficticios para analise de negocios em TI
+TI0034;Intelbras;Equipamento;Infraestrutura; 1646.29 ; 984.75 ;Dados ficticios para analise de negocios em TI
+TI0035;Microsoft;Equipamento;Servidores; 5934.58 ; 4122.58 ;Dados ficticios para analise de negocios em TI
+TI0036;Fortinet;Hardware;Suporte Tecnico; 300.01 ; 221.12 ;Dados ficticios para analise de negocios em TI
+TI0037;HP;Servicos;Suporte Tecnico; 6880.96 ; 4535.1 ;Dados ficticios para analise de negocios em TI
+TI0038;Ubiquiti;Servicos;Servidores; 2158.77 ; 1545.2 ;Dados ficticios para analise de negocios em TI
+TI0039;Dell;Licenca;Suporte Tecnico; 446.17 ; 294.85 ;Dados ficticios para analise de negocios em TI
+TI0040;Cisco;Equipamento;Suporte Tecnico; 2858.46 ; 1674.72 ;Dados ficticios para analise de negocios em TI
+TI0041;Intelbras;Hardware;Redes; 7445.94 ; 4261.77 ;Dados ficticios para analise de negocios em TI
+TI0042;Dell;Licenca;Redes; 8431.74 ; 5670.11 ;Dados ficticios para analise de negocios em TI
+TI0043;Ubiquiti;Licenca;Seguranca da Informacao; 6012.65 ; 4068.69 ;Dados ficticios para analise de negocios em TI
+TI0044;Microsoft;Licenca;Infraestrutura; 2377.36 ; 1442.05 ;Dados ficticios para analise de negocios em TI
+TI0045;HP;Equipamento;Suporte Tecnico; 4798.88 ; 3002.66 ;Dados ficticios para analise de negocios em TI
+TI0046;Lenovo;Licenca;Infraestrutura; 1845.98 ; 1324.07 ;Dados ficticios para analise de negocios em TI
+TI0047;Fortinet;Hardware;Seguranca da Informacao; 1421.3 ; 1035.42 ;Dados ficticios para analise de negocios em TI
+TI0048;Lenovo;Software;Seguranca da Informacao; 3166.86 ; 1820.31 ;Dados ficticios para analise de negocios em TI
+TI0049;Fortinet;Software;Redes; 5858.1 ; 3475.97 ;Dados ficticios para analise de negocios em TI
+TI0050;Microsoft;Software;Servidores; 2751.1 ; 1997.28 ;Dados ficticios para analise de negocios em TI
+TI0051;Intelbras;Hardware;Infraestrutura; 2366.16 ; 1718.5 ;Dados ficticios para analise de negocios em TI
+TI0052;Microsoft;Licenca;Servidores; 1773.47 ; 988.14 ;Dados ficticios para analise de negocios em TI
+TI0053;Dell;Equipamento;Suporte Tecnico; 6838.45 ; 4164.88 ;Dados ficticios para analise de negocios em TI
+TI0054;Microsoft;Hardware;Seguranca da Informacao; 1299.18 ; 802.9 ;Dados ficticios para analise de negocios em TI
+TI0055;Dell;Equipamento;Redes; 5331.05 ; 3299.95 ;Dados ficticios para analise de negocios em TI
+TI0056;HP;Software;Infraestrutura; 1815.5 ; 1130.37 ;Dados ficticios para analise de negocios em TI
+TI0057;Fortinet;Equipamento;Suporte Tecnico; 824.7 ; 497.09 ;Dados ficticios para analise de negocios em TI
+TI0058;Microsoft;Servicos;Redes; 4407.89 ; 3101.43 ;Dados ficticios para analise de negocios em TI
+TI0059;Dell;Licenca;Redes; 1058.39 ; 793.74 ;Dados ficticios para analise de negocios em TI
+TI0060;Intelbras;Equipamento;Infraestrutura; 7589.91 ; 5289.18 ;Dados ficticios para analise de negocios em TI
+TI0061;Lenovo;Hardware;Seguranca da Informacao; 3387.81 ; 2495.89 ;Dados ficticios para analise de negocios em TI
+TI0062;Intelbras;Servicos;Suporte Tecnico; 8420.38 ; 4757.04 ;Dados ficticios para analise de negocios em TI
+TI0063;Cisco;Licenca;Infraestrutura; 1872.33 ; 1142.98 ;Dados ficticios para analise de negocios em TI
+TI0064;Dell;Licenca;Infraestrutura; 6029.21 ; 4325.43 ;Dados ficticios para analise de negocios em TI
+TI0065;Microsoft;Licenca;Suporte Tecnico; 2604.35 ; 1510.2 ;Dados ficticios para analise de negocios em TI
+TI0066;Ubiquiti;Licenca;Seguranca da Informacao; 4433.81 ; 3012.67 ;Dados ficticios para analise de negocios em TI
+TI0067;Lenovo;Licenca;Suporte Tecnico; 7092.08 ; 4218.42 ;Dados ficticios para analise de negocios em TI
+TI0068;Microsoft;Hardware;Servidores; 1980.85 ; 1209.91 ;Dados ficticios para analise de negocios em TI
+TI0069;HP;Licenca;Seguranca da Informacao; 3074.09 ; 1945.95 ;Dados ficticios para analise de negocios em TI
+TI0070;HP;Hardware;Servidores; 2947.85 ; 2027.21 ;Dados ficticios para analise de negocios em TI
+TI0071;Fortinet;Servicos;Infraestrutura; 3619.3 ; 2702.33 ;Dados ficticios para analise de negocios em TI
+TI0072;Microsoft;Software;Suporte Tecnico; 2060.92 ; 1500.61 ;Dados ficticios para analise de negocios em TI
+TI0073;Ubiquiti;Licenca;Seguranca da Informacao; 7129.71 ; 5014.31 ;Dados ficticios para analise de negocios em TI
+TI0074;Cisco;Hardware;Servidores; 2243.99 ; 1422.76 ;Dados ficticios para analise de negocios em TI
+TI0075;Intelbras;Servicos;Redes; 718.35 ; 532.9 ;Dados ficticios para analise de negocios em TI
+TI0076;Dell;Licenca;Infraestrutura; 6828.13 ; 4946.63 ;Dados ficticios para analise de negocios em TI
+TI0077;Microsoft;Software;Suporte Tecnico; 7670.35 ; 4603.26 ;Dados ficticios para analise de negocios em TI
+TI0078;Ubiquiti;Hardware;Infraestrutura; 7518.22 ; 4904.17 ;Dados ficticios para analise de negocios em TI
+TI0079;Ubiquiti;Hardware;Infraestrutura; 7609.96 ; 4821.23 ;Dados ficticios para analise de negocios em TI
+TI0080;Cisco;Equipamento;Redes; 1238.63 ; 756.07 ;Dados ficticios para analise de negocios em TI
+TI0081;Dell;Software;Seguranca da Informacao; 2288.98 ; 1373.09 ;Dados ficticios para analise de negocios em TI
+TI0082;HP;Equipamento;Infraestrutura; 7881.18 ; 4982.81 ;Dados ficticios para analise de negocios em TI
+TI0083;Dell;Equipamento;Suporte Tecnico; 8393.04 ; 5277.1 ;Dados ficticios para analise de negocios em TI
+TI0084;Microsoft;Servicos;Redes; 5927.98 ; 4041.78 ;Dados ficticios para analise de negocios em TI
+TI0085;Microsoft;Hardware;Servidores; 3894.13 ; 2231.37 ;Dados ficticios para analise de negocios em TI
+TI0086;HP;Software;Suporte Tecnico; 2496.44 ; 1603.45 ;Dados ficticios para analise de negocios em TI
+TI0087;Cisco;Hardware;Infraestrutura; 7797.6 ; 4975.69 ;Dados ficticios para analise de negocios em TI
+TI0088;Lenovo;Licenca;Servidores; 8311.01 ; 5751.35 ;Dados ficticios para analise de negocios em TI
+TI0089;Lenovo;Software;Seguranca da Informacao; 6786.86 ; 4477.61 ;Dados ficticios para analise de negocios em TI
+TI0090;Fortinet;Equipamento;Servidores; 4857.56 ; 3162.02 ;Dados ficticios para analise de negocios em TI
+TI0091;Intelbras;Equipamento;Redes; 399.23 ; 225.56 ;Dados ficticios para analise de negocios em TI
+TI0092;Fortinet;Licenca;Redes; 4499.36 ; 2850.98 ;Dados ficticios para analise de negocios em TI
+TI0093;Cisco;Software;Suporte Tecnico; 4507.5 ; 3049.3 ;Dados ficticios para analise de negocios em TI
+TI0094;HP;Hardware;Servidores; 3008.75 ; 2127.42 ;Dados ficticios para analise de negocios em TI
+TI0095;Lenovo;Software;Seguranca da Informacao; 2626.22 ; 1896.53 ;Dados ficticios para analise de negocios em TI
+TI0096;Fortinet;Equipamento;Redes; 6783.07 ; 4643.75 ;Dados ficticios para analise de negocios em TI
+TI0097;Dell;Equipamento;Servidores; 7117.96 ; 5305.91 ;Dados ficticios para analise de negocios em TI
+TI0098;Ubiquiti;Servicos;Suporte Tecnico; 646.25 ; 482.85 ;Dados ficticios para analise de negocios em TI
+TI0099;Intelbras;Servicos;Servidores; 7334.92 ; 4736.98 ;Dados ficticios para analise de negocios em TI
+TI0100;Microsoft;Hardware;Servidores; 1041.75 ; 766.41 ;Dados ficticios para analise de negocios em TI
+TI0101;Dell;Equipamento;Suporte Tecnico; 8036.9 ; 5806.01 ;Dados ficticios para analise de negocios em TI
+TI0102;Fortinet;Licenca;Infraestrutura; 2353.68 ; 1436.37 ;Dados ficticios para analise de negocios em TI
+TI0103;Fortinet;Licenca;Infraestrutura; 741.71 ; 461.61 ;Dados ficticios para analise de negocios em TI
+TI0104;Ubiquiti;Equipamento;Servidores; 1346.43 ; 991.24 ;Dados ficticios para analise de negocios em TI
+TI0105;Fortinet;Licenca;Redes; 8262.56 ; 5850.99 ;Dados ficticios para analise de negocios em TI
+TI0106;HP;Software;Seguranca da Informacao; 5120.04 ; 3014.19 ;Dados ficticios para analise de negocios em TI
+TI0107;Cisco;Licenca;Suporte Tecnico; 4209.54 ; 2411.4 ;Dados ficticios para analise de negocios em TI
+TI0108;Fortinet;Servicos;Suporte Tecnico; 711.2 ; 399.77 ;Dados ficticios para analise de negocios em TI
+TI0109;Cisco;Servicos;Redes; 2343.26 ; 1510.89 ;Dados ficticios para analise de negocios em TI
+TI0110;Cisco;Hardware;Servidores; 1642.84 ; 1000.27 ;Dados ficticios para analise de negocios em TI
+TI0111;Ubiquiti;Software;Infraestrutura; 6951.34 ; 4365.36 ;Dados ficticios para analise de negocios em TI
+TI0112;Ubiquiti;Licenca;Suporte Tecnico; 6176.71 ; 3631.71 ;Dados ficticios para analise de negocios em TI
+TI0113;HP;Servicos;Redes; 5505.87 ; 3577.17 ;Dados ficticios para analise de negocios em TI
+TI0114;Lenovo;Equipamento;Infraestrutura; 1518.92 ; 906.08 ;Dados ficticios para analise de negocios em TI
+TI0115;Lenovo;Software;Infraestrutura; 4694.46 ; 2713.88 ;Dados ficticios para analise de negocios em TI
+TI0116;HP;Licenca;Redes; 1941.89 ; 1335.12 ;Dados ficticios para analise de negocios em TI
+TI0117;Dell;Servicos;Seguranca da Informacao; 7258.39 ; 4076.07 ;Dados ficticios para analise de negocios em TI
+TI0118;HP;Licenca;Redes; 5215.69 ; 2981.13 ;Dados ficticios para analise de negocios em TI
+TI0119;Ubiquiti;Licenca;Servidores; 2327.65 ; 1399.42 ;Dados ficticios para analise de negocios em TI
+TI0120;HP;Hardware;Suporte Tecnico; 6019.19 ; 3527.72 ;Dados ficticios para analise de negocios em TI
